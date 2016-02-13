@@ -7,7 +7,7 @@
    + practically, no documentation: e.g., type parameter P and L unexplained (cf P - datapoint, L - label)
    + binary classifier uses L for labels, but internally... 
 <TT>L trueLabel = (L)(Object) "true"</tt> 
-   + in general, OO concepts are misunderstood worked out clearly
+   + clearly, generics is misunderstood 
    + it would be a good exercise to take the core Java parts of LIB_SVM and provide a "normal" OO implementation
 
 <div><b>2016/01/12<b></div>
